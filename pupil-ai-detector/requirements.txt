@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+mediapipe
+opencv-python
+numpy
+pandas
+requests
+scikit-learn
+joblib
